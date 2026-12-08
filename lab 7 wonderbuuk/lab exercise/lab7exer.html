@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Homepage - Q1 to Q7</title>
+    <link rel="stylesheet" href="lab7style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- QUESTION 3: Side Navigation -->
+    <nav class="sidenav">
+        <a href="#home" title="Home"><i class="fas fa-home"></i><span>Home</span></a>
+        <a href="#gallery" title="Gallery"><i class="fas fa-images"></i><span>Gallery</span></a>
+        <a href="#profile" title="Profile"><i class="fas fa-user"></i><span>Profile</span></a>
+        <a href="#progress" title="Progress"><i class="fas fa-tasks"></i><span>Progress</span></a>
+        <a href="#faq" title="FAQ"><i class="fas fa-question-circle"></i><span>FAQ</span></a>
+    </nav>
+
+    <main class="main-content">
+
+        <!-- QUESTION 1 & 2: Transparent Image Text + Form on Image -->
+        <section id="home" class="hero-section">
+            <div class="transparent-text">
+                <h1>Explore the Beauty of Nature</h1>
+                <p>Discover breathtaking landscapes, peaceful trails, and unforgettable outdoor adventures. Log in to start your journey today.</p>
+            </div>
+
+            <form class="form-container" action="#" method="post">
+                <h2>Member Login</h2>
+
+                <label for="email"><b>Email</b></label>
+                <input type="email" id="email" placeholder="Enter your email" name="email" required>
+
+                <label for="psw"><b>Password</b></label>
+                <input type="password" id="psw" placeholder="Enter your password" name="psw" required>
+
+                <button type="submit" class="btn">Login</button>
+            </form>
+        </section>
+
+        <!-- QUESTION 4: Automatic Slideshow -->
+        <section id="gallery" class="section-box">
+            <h2 class="section-title">Featured Destinations</h2>
+            <div class="slideshow-container">
+                <div class="mySlides fade">
+                    <img src="mountain.jpg" alt="Mountain View">
+                    <div class="caption">Misty Mountain Peaks</div>
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="beaches.jpg" alt="Tropical Beach">
+                    <div class="caption">Crystal Clear Beaches</div>
+                </div>
+
+                <div class="mySlides fade">
+                    <img src="forest.jpg" alt="Green Forest">
+                    <div class="caption">Enchanted Green Forest</div>
+                </div>
+            </div>
+
+            <div class="dots-container">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </section>
+
+        <!-- QUESTION 5: Profile Card -->
+        <section id="profile" class="section-box profile-section">
+            <h2 class="section-title">Meet the Explorer</h2>
+            <div class="profile-card">
+                <img src="people.jpg" alt="Profile Picture" class="profile-image">
+                <h3 class="profile-name">Aina Sofea</h3>
+                <p class="profile-title">Nature Photographer & Travel Blogger</p>
+                <p class="profile-desc">Passionate about capturing hidden gems across Malaysia and sharing sustainable travel tips with fellow adventurers.</p>
+                
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                </div>
+
+                <button class="contact-btn">Contact Me</button>
+            </div>
+        </section>
+
+        <!-- QUESTION 6: Progress Bar -->
+        <section id="progress" class="section-box">
+            <h2 class="section-title">2026 Expedition Progress</h2>
+            <div class="widget-box">
+                <p class="widget-subtitle">Track our journey across 10 national parks in Malaysia (<span id="progress-text">0%</span> completed)</p>
+                <div class="progress-container">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+                <div class="btn-group">
+                    <button id="increase-progress" class="action-btn">Increase Progress (+10%)</button>
+                    <button id="reset-progress" class="action-btn reset-btn">Reset</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUESTION 7: Collapsible Section -->
+        <section id="faq" class="section-box profile-section">
+            <h2 class="section-title">Frequently Asked Questions (FAQ)</h2>
+            <div class="widget-box faq-box">
+                <button class="collapsible">What should I pack for a beginner nature trail? <i class="fas fa-chevron-down"></i></button>
+                <div class="content">
+                    <p>Bring plenty of drinking water, comfortable hiking shoes with good grip, a lightweight raincoat, insect repellent, and a basic first-aid kit.</p>
+                </div>
+
+                <button class="collapsible">Are guided tours suitable for families with children? <i class="fas fa-chevron-down"></i></button>
+                <div class="content">
+                    <p>Yes! We offer easy-level scenic trails specifically designed for families, beginners, and casual nature photographers.</p>
+                </div>
+
+                <button class="collapsible">How do I book an upcoming expedition? <i class="fas fa-chevron-down"></i></button>
+                <div class="content">
+                    <p>Simply log in using the member form at the top of the homepage to view available dates and reserve your slot online.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

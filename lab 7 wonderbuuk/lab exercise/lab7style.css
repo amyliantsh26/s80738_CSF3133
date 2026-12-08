@@ -1,0 +1,423 @@
+ body{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth; 
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+/* =========================================
+   QUESTION 3: Side Navigation
+   ========================================= */
+.sidenav {
+    height: 100%;
+    width: 160px;
+    position: fixed;
+    z-index: 100;
+    top: 0;
+    left: 0;
+    background-color: #111;
+    padding-top: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidenav a {
+    padding: 16px 20px;
+    text-decoration: none;
+    font-size: 16px;
+    color: #bbb;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: 0.3s;
+}
+
+.sidenav a:hover {
+    color: #fff;
+    background-color: #007bff;
+}
+
+.main-content {
+    margin-left: 160px;
+}
+
+/* =========================================
+   QUESTION 1 & 2: Transparent Text & Form
+   ========================================= */
+.hero-section {
+    background-image: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80");
+    min-height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 6%;
+    gap: 30px;
+}
+
+.transparent-text {
+    max-width: 520px;
+    background: rgba(0, 0, 0, 0.58);
+    color: #ffffff;
+    padding: 35px;
+    border-radius: 10px;
+}
+
+.transparent-text h1 {
+    font-size: 2.4rem;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.transparent-text p {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: #f1f1f1;
+}
+
+.form-container {
+    width: 100%;
+    max-width: 360px;
+    padding: 28px;
+    background-color: rgba(255, 255, 255, 0.94);
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.form-container label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #444;
+}
+
+.form-container input[type="email"],
+.form-container input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.btn {
+    background-color: #007bff;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+}
+
+/* =========================================
+   QUESTION 4: Automatic Slideshow
+   ========================================= */
+.section-box {
+    padding: 60px 6%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: #222;
+}
+
+.slideshow-container {
+    max-width: 850px;
+    position: relative;
+    margin: auto;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.mySlides {
+    display: none;
+}
+
+.mySlides img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    display: block;
+}
+
+.caption {
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    font-size: 18px;
+    padding: 14px;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+.dots-container {
+    margin-top: 15px;
+}
+
+.dot {
+    height: 12px;
+    width: 12px;
+    margin: 0 4px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.4s ease;
+}
+
+.active-dot {
+    background-color: #007bff;
+}
+
+.fade {
+    animation: fadeEffect 1.2s;
+}
+
+@keyframes fadeEffect {
+    from { opacity: 0.4; }
+    to { opacity: 1; }
+}
+
+/* =========================================
+   QUESTION 5: Profile Card
+   ========================================= */
+.profile-section {
+    background-color: #e9eef3;
+}
+
+.profile-card {
+    background: #ffffff;
+    max-width: 350px;
+    margin: 0 auto;
+    padding: 30px 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.profile-image {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #007bff;
+    margin-bottom: 15px;
+}
+
+.profile-name {
+    font-size: 22px;
+    color: #222;
+    margin-bottom: 5px;
+}
+
+.profile-title {
+    font-size: 14px;
+    color: #007bff;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.profile-desc {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.social-links {
+    margin-bottom: 20px;
+}
+
+.social-links a {
+    text-decoration: none;
+    font-size: 20px;
+    color: #555;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #007bff;
+}
+
+.contact-btn {
+    background: #111;
+    color: #fff;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.contact-btn:hover {
+    background: #007bff;
+}
+/* =========================================
+   QUESTION 6: Progress Bar
+   ========================================= */
+.widget-box {
+    max-width: 700px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.widget-subtitle {
+    margin-bottom: 20px;
+    color: #555;
+    font-size: 16px;
+}
+
+.progress-container {
+    width: 100%;
+    background: #e0e0e0;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    height: 28px;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0%;
+    background: #4caf50;
+    border-radius: 20px;
+    transition: width 0.4s ease-in-out;
+}
+
+.btn-group {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.action-btn {
+    padding: 10px 20px;
+    font-size: 15px;
+    color: #fff;
+    background: #4caf50;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.action-btn:hover {
+    background: #45a049;
+}
+
+.reset-btn {
+    background: #f44336;
+}
+
+.reset-btn:hover {
+    background: #d32f2f;
+}
+
+/* =========================================
+   QUESTION 7: Collapsible Section
+   ========================================= */
+.faq-box {
+    text-align: left;
+}
+
+.collapsible {
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    padding: 15px 20px;
+    width: 100%;
+    border: none;
+    text-align: left;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.3s ease;
+}
+
+.collapsible:first-child {
+    margin-top: 0;
+}
+
+.collapsible:hover, .collapsible.active {
+    background-color: #0056b3;
+}
+
+.content {
+    padding: 15px 20px;
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+    border-top: none;
+    border-radius: 0 0 6px 6px;
+    display: none;
+    overflow: hidden;
+    line-height: 1.6;
+    color: #444;
+}
+
+@media (max-width: 900px) {
+    .hero-section {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .form-container {
+        text-align: left;
+    }
+}
+
+@media (max-width: 600px) {
+    .sidenav {
+        width: 60px;
+    }
+
+    .sidenav a span {
+        display: none; 
+    }
+
+    .main-content {
+        margin-left: 60px;
+    }
+
+    .mySlides img {
+        height: 260px;
+    }
+}
